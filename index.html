@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>My Game and Anime Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h1>My Game and Anime Library</h1>
+        <div class="filterArea">
+            <button id="chooseAllWork">ALL</button>
+            <button id="chooseAnime">ANIME</button>
+            <button id="chooseGame">GAME</button>
+        </div>
+        
+    </div>
+    <div class="searchArea">
+        <input type="text" id="searchInput" placeholder="搜索一个游戏/动漫">
+        <button id="searchButton">搜索</button>
+    </div>
+    <div class="addArea">
+        <input type="text" id="nameAdd" placeholder="名称">
+        <input type="number" id="workYear" placeholder="年代" value="2026" min="1970" max="2030">
+        <select id="gameOrAnime">
+            <option value="game">游戏</option>
+            <option value="anime">动漫</option>
+        </select>
+        <select id="tag">
+            <option value="action">动作</option>
+            <option value="adventure">冒险</option>
+            <option value="daily">日常</option>
+            <option value="romance">恋爱</option>
+            <option value="fantasy">奇幻</option>
+            <option value="music">音乐</option>
+        </select>
+        <select id="state">
+            <option value="want">想玩/想看</option>
+            <option value="doing">在玩/在看</option>
+            <option value="done">玩过/看过</option>
+        </select>
+        <button id="addButton">添加</button>
+    </div>
+    <ul class="Library" id="worklist"></ul>
+    <script src="main.js"></script>
+</body>
+</html>
